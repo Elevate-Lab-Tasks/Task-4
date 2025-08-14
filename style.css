@@ -1,0 +1,57 @@
+/* Base styles */
+
+
+    /* Media query for devices with a max width of 600px */
+    @media (min-width: 600px) {
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        display: flex;
+        background-color: lightblue;
+        text-align: justify;
+      }
+      nav{
+        display: flex;
+        flex-direction: column;
+        height: 70vh;
+        background-color: whitesmoke;
+        margin: 10px;
+      }
+    }
+
+    /* Media query for devices with a min width of 601px and max width of 1200px */
+    @media (max-width: 601px) {
+      body {
+        background-color: lightgreen;
+        display: flex;
+        flex-direction: column;
+        font-size: small;
+        text-align: justify;
+      }
+      nav{
+      display: flex;
+      flex-direction: row;
+      justify-content: space-around;
+      background-color: whitesmoke;
+      padding: 2rem;
+      padding: 5px;
+    }
+    }
+
+    
+    nav{
+      display: flex;
+      justify-content: space-around;
+      background-color: whitesmoke;
+      padding: 1rem;
+      box-shadow: 0 2px 8px black;
+    }
+
+    nav a {
+      color: black;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
